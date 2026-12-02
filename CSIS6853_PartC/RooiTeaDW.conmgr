@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="RooiTeaDW"
+  DTS:DTSID="{D73356A1-955C-4755-AE85-699DE1E77178}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=localhost;Initial Catalog=RooiTeaDW;Provider=SQLNCLI11.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-CSIS6853_PartC-{D73356A1-955C-4755-AE85-699DE1E77178}RooiTeaDW;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

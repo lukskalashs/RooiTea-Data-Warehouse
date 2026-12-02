@@ -1,0 +1,5 @@
+IF DB_ID(N'RooiTeaDW') IS NULL
+BEGIN
+    CREATE DATABASE [RooiTeaDW];
+END;
+GO
