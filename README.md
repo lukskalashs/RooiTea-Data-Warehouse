@@ -92,7 +92,7 @@ The ETL solution expects SQL Server Native Client 11 (`SQLNCLI11`) in its curren
 
 ## Large files
 
-The Power BI report is tracked with Git LFS because it exceeds GitHub's 100 MB regular-file limit. Run `git lfs install` before staging or committing it; use `git lfs pull` after cloning to download it. The 1.5 GB project demonstration video is intentionally not stored in this repository; dashboard screenshots are provided as previews.
+The Power BI report is tracked with Git LFS because it exceeds GitHub's 100 MB regular-file limit. Run `git lfs install` before staging or committing it; use `git lfs pull` after cloning to download it. The 1.5 GB project demonstration video is hosted externally rather than stored in this repository; [watch the project demonstration on Google Drive](https://drive.google.com/file/d/1lgh5KASrcocdzgqc5j3xA7ijSUFF99wR/view?usp=drive_link). Dashboard screenshots are included as previews.
 
 ## Technologies
 
